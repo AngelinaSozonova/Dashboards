@@ -1,15 +1,21 @@
-export interface InstitutionSlice {
-  name: string;
-  value: number;
-  color: string;
-}
+import { Item } from "@/types";
 
-export interface TopReagentRow {
-  name: string;
-  [reagent: string]: string | number;
+export interface DiagramOrg {
+  organization: Item;
+  summ: number;
 }
 
 export interface DetailRow {
-  organization: string;
+  name: Item;
+  value: number;
+}
+
+export interface ReagentsDiagram {
+  reagent: Item;
+  summ: number;
+}
+
+export interface TableData {
+  organization: Item;
   summ: number;
 }

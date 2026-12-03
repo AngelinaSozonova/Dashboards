@@ -21,10 +21,10 @@ import SearchSelect from "@/ui-components/SearchSelect/SearchSelect";
 import { formatMoney } from "@/helpers";
 import PieTooltip from "@/ui-components/Tooltips/PieTooltip/PieTooltip";
 import BarTooltip from "@/ui-components/Tooltips/BarTooltip/BarTooltip";
-import { InstitutionSlice, TopReagentRow } from "./types";
 import { filterData } from "./utils";
 import axios from "axios";
 import { Item } from "@/types";
+import { TableData } from "./types";
 
 export default function FinanceDashboard() {
   const [dateFrom, setDateFrom] = useState("");
@@ -36,7 +36,7 @@ export default function FinanceDashboard() {
   const [dataDiagramOrg, setDataDiagramOrg] = useState([]);
   const [dataDiagramReagents, setDataDiagramReagents] = useState([]);
   const [kpi, setKpi] = useState(null);
-  const [tableData, setTableData] = useState([]);
+  const [tableData, setTableData] = useState<TableData[]>([]);
   const [topOrg, setTopOrg] = useState<Item | null>(null);
 
   const activeCount = [dateFrom, dateTo, organization].filter(Boolean).length;

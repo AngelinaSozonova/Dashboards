@@ -1,16 +1,16 @@
 import { Item } from "@/types";
-import { DetailRow, InstitutionSlice, TopReagentRow } from "./types";
+import { DetailRow, DiagramOrg, ReagentsDiagram } from "./types";
 
 export function filterData(
   org: Item | null,
-  arrDataInstitutions: InstitutionSlice[],
-  arrDataTopCharts: TopReagentRow[]
+  arrDataInstitutions: DiagramOrg[],
+  arrDataTopCharts: ReagentsDiagram[]
 ) {
   /*   const institutions = arrDataInstitutions.filter(
     (i) => !org || i.name === org
   ); */
   const topChart = arrDataTopCharts.map((r) => ({ ...r }));
-  const details: DetailRow[] = arrDataInstitutions.map((i) => ({
+  const details = arrDataInstitutions.map((i) => ({
     name: i?.organization?.name,
     value: i.summ,
   }));
