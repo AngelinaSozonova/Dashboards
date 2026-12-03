@@ -22,8 +22,8 @@ export const filterData = (
     (it) =>
       it.organization != null &&
       (!org || it.organization?.id === org?.id) &&
-      (!wh || it.warehouse?.id === wh?.id) &&
-      (!u || it.unit?.id === u?.id)
+      (!wh || it.warehouse?.id === wh?.id) /* &&
+      (!u || it.nomenclature?.id === u?.id) */
   );
   const factor = org || wh || u ? 0.7 : 1;
   const series = arrDataSeries.map((s) => ({
