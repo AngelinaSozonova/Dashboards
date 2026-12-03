@@ -152,8 +152,8 @@ export default function ReagentsDashboard() {
       },
       params: {
         ...(organization && { organization: organization?.id }),
-        ...(warehouse && { organization: warehouse?.id }),
-        ...(nomenclature && { organization: nomenclature?.id }),
+        ...(warehouse && { warehouse: warehouse?.id }),
+        ...(nomenclature && { nomenclature: nomenclature?.id }),
       },
     };
 
